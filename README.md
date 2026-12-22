@@ -43,7 +43,7 @@
 
   [![Skills](https://skillicons.dev/icons?i=python,cpp,nextjs,postgres,graphql)](https://devsuryansh.in)
 
-<!-- # 📈 Statistics
+# 📈 Statistics
 
 <table width="100%">
   <tr>
@@ -63,11 +63,11 @@
   <tr>
     <td colspan="2" align="center">
 
-[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=devSuryansh&grid=false&bg_color=0d1117&radius=1&line=4c71f2&area=true&hide_title=true&color=f8f8ff&theme=github-dark&hide_border=true)](https://devsuryansh.in)
+[![GitHub Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=devSuryansh&grid=false&bg_color=0d1117&radius=1&line=4c71f2&area=true&hide_title=true&color=f8f8ff&theme=github-dark&hide_border=true)](https://devsuryansh.in)
 
   </td>
   </tr>
-</table> -->
+</table>
 
 #
 
